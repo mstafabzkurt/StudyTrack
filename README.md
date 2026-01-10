@@ -1,16 +1,1 @@
-# study_track
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+**StudyTrack**, öğrencilerin ders çalışma sürelerini takip etmesini, hedefler belirleyerek disiplin kazanmasını ve diğer öğrencilerle sosyalleşmesini sağlayan kapsamlı bir üretkenlik (productivity) uygulamasıdır. **Flutter** ve **Firebase** teknolojileri kullanılarak geliştirilen proje; gerçek zamanlı veri akışı, grafiksel analizler ve sosyal medya özelliklerini tek bir platformda birleştirir.
